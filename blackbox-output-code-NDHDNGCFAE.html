@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pearl Driver Paris – Luxury Airport Transfers & Private Tours</title>
+    <meta name="description" content="5⭐ Luxury chauffeur service Paris. CDG/Orly private transfers, VIP tours, executive cars. English-speaking driver. Book Pearl Driver Paris now!">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        :root {
+            --black: #0a0a0a;
+            --dark: #1a1a1a;
+            --gold: #D4AF37;
+            --pearl: #F5F5F5;
+            --white: #FFFFFF;
+            --accent: #E94560;
+            --shadow-gold: 0 35px 100px rgba(212, 175, 55, 0.3);
+            --shadow-main: 0 25px 80px rgba(0,0,0,0.4);
+            --gradient-gold: linear-gradient(135deg, #D4AF37 0%, #F7D794 50%, #D4AF37 100%);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black);
+            color: var(--pearl);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        /* Navigation Luxury */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(10,10,10,0.95);
+            backdrop-filter: blur(30px);
+            z-index: 10000;
+            padding: 1.2rem 0;
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        .nav-container {
+            max-width: 1600px;
+            margin: 0 auto;
+            padding: 0 3rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            font-weight: 700;
+            background: var(--gradient-gold);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-decoration: none;
+            letter-spacing: -0.02em;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 3rem;
+        }
+
+        .nav-link {
+            color: var(--pearl);
+            font-weight: 500;
+            text-decoration: none;
+            position: relative;
+            transition: all 0.3s ease;
+            padding: 0.5rem 0;
+        }
+
+        .nav-link::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background: var(--gradient-gold);
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            transform: translateX(-50%);
+        }
+
+        .nav-link:hover::before {
+            width: 100%;
+        }
+
+        .nav-link:hover {
+            color: var(--gold);
+        }
+
+        /* Hero Section Luxury */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(135deg, rgba(0,0,0,0.7) 0%, rgba(10,10,10,0.9) 100%),
+                        url('https://images.unsplash.com/photo-1558618047-3c8c76ca3e71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80') center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 20% 80%, rgba(212, 175, 55, 0.1) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 20%, rgba(233, 69, 96, 0.1) 0%, transparent 50%);
+        }
+
+        .hero-content {
+            max-width: 900px;
+            padding: 0 2rem;
+            z-index: 2;
+            position: relative;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: var(--gradient-gold);
+            color: var(--black);
+            padding: 0.8rem 2rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow-gold);
+            animation: glow 3s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from { box-shadow: var(--shadow-gold); }
+            to { box-shadow: 0 0 40px rgba(212, 175, 55, 0.6); }
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(4rem, 8vw, 7rem);
+            font-weight: 700;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            letter-spacing: -0.03em;
+            background: linear-gradient(135deg, var(--gold) 0%, var(--pearl) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            opacity: 0.95;
+            margin-bottom: 3rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 1.3rem 3rem;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            font-size: 1.1rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.8rem;
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary {
+            background: var(--gradient-gold);
+            color: var(--black);
+            box-shadow: var(--shadow-gold);
+            font-weight: 700;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-8px) scale(1.05);
+            box-shadow: 0 40px 120px rgba(212, 175, 55, 0.5);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--pearl);
+            border: 2px solid var(--gold);
+            backdrop-filter: blur(10px);
+        }
+
+        .btn-secondary:hover {
+            background: var(--gold);
+            color: var(--black);
+            transform: translateY(-5px);
+        }
+
+        /* WhatsApp Luxury */
+        .whatsapp-float {
+            position: fixed;
+            width: 80px;
+            height: 80px;
+            bottom: 3rem;
+            right: 3rem;
+            background: linear-gradient(135deg, #25D366, #128C7E);
+            color: white;
+            border-radius: 50%;
+            font-size: 2.2rem;
+            box-shadow: 0 20px 60px rgba(37, 211, 102, 0.6);
+            z-index: 10000;
+            animation: pulse 2s infinite;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            border: 4px solid rgba(255,255,255,0.2);
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 20px 60px rgba(37, 211, 102, 0.6); }
+            50% { transform: scale(1.1); box-shadow: 0 0 40px rgba(37, 211, 102, 0.9); }
+            100% { transform: scale(1); box-shadow: 0 20px 60px rgba(37, 211, 102, 0.6); }
+        }
+
+        /* Sections */
+        .section {
+            padding: 120px 0;
+            position: relative;
+        }
+
+        .container {
+            max-width: 1600px;
+            margin: 0 auto;
+            padding: 0 3rem;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(3rem, 6vw, 5rem);
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 5rem;
+            background: var(--gradient-gold);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--gradient-gold);
+            border-radius: 2px;
+        }
+
+        /* Services Luxury */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+            gap: 3rem;
+        }
+
+        .service-card {
+            background: rgba(255,255,255,0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255,255,255,0.1);
+            padding: 3.5rem 2.5rem;
+            border-radius: 30px;
+            text-align: center;
+            transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--gradient-gold);
+            transform: scaleX(0);
+            transition: transform 0.5s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-20px) scale(1.02);
+            background: rgba(255,255,255,0.1);
+            box-shadow: var(--shadow-gold);
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-icon {
+            width: 100px;
+            height: 100px;
+            background: var(--gradient-gold);
+            border-radius: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 2rem;
+            font-size: 2.5rem;
+            color: var(--black);
+            box-shadow: var(--shadow-gold);
+        }
+
+        .service-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            color: var(--pearl);
+        }
+
+        /* Booking Form Luxury */
+        .booking-section {
+            background: linear-gradient(135deg, rgba(10,10,10,0.9) 0%, rgba(26,26,26,0.9) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .booking-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 60%;
+            height: 120%;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.05) 0%, transparent 70%);
+        }
+
+        .booking-form {
+            background: rgba(255,255,255,0.05);
+            backdrop-filter: blur(30px);
+            border: 1px solid rgba(255,255,255,0.1);
+            padding: 4rem;
+            border-radius: 30px;
+            max-width: 700px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .form-group {
+            margin-bottom: 2rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 1rem;
+            font-weight: 600;
+            color: var(--pearl);
+            font-size: 1.1rem;
+        }
+
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 1.3rem 1.8rem;
+            background: rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.2);
+            border-radius: 20px;
+            color: var(--pearl);
+            font-size: 1.1rem;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+
+        .form-group input::placeholder {
+            color: rgba(255,255,255,0.6);
+        }
+
+        .form-group input:focus, .form-group select:focus {
+            outline: none;
+            border-color: var(--gold);
+            box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.2);
+            background: rgba(255,255,255,0.15);
+        }
+
+        /* About Luxury */
+        .about-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 2.5rem;
+            margin: 4rem 0;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 2.5rem 1.5rem;
+            background: rgba(255,255,255,0.03);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 25px;
+            backdrop-filter: blur(20px);
+            transition: all 0.4s ease;
+        }
+
+        .stat-item:hover {
+            background: rgba(212, 175, 55, 0.1);
+            border-color: var(--gold);
+            transform: translateY(-10px);
+        }
+
+        .stat-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            font-weight: 800;
+            background: var(--gradient-gold);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Gallery Luxury */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .gallery-item {
+            height: 350px;
+            background-size: cover;
+            background-position: center;
+            border-radius: 25px;
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+            transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        .gallery-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.2) 0%, rgba(233, 69, 96, 0.2) 100%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05) translateY(-15px);
+            box-shadow: var(--shadow-gold);
+        }
+
+        .gallery-item:hover::before {
+            opacity: 1;
+        }
+
+        /* Testimonials */
+        .testimonial-card {
+            background: rgba(255,255,255,0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255,255,255,0.1);
+            padding: 3rem;
+            border-radius: 25px;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .stars {
+            color: var(--gold);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        /* FAQ Luxury */
+        .faq-item {
+            background: rgba(255,255,255,0.03);
+            margin-bottom: 1.5rem;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .faq-question {
+            padding: 2.5rem 3rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .faq-question:hover {
+            background: rgba(212, 175, 55, 0.1);
+        }
+
+        /* Footer Luxury */
+        .footer {
+            background: var(--dark);
+            padding: 5rem 0 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .footer h3, .footer h4 {
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Animations */
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(60px);
+            transition: all 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        .fade-in-up.animate {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-menu { display: none; }
+            .cta-buttons { flex-direction: column; align-items: center; }
+            .container { padding: 0 1.5rem; }
+            .services-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">💎 Pearl Driver Paris</a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#booking" class="nav-link">Book Now</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-badge fade-in-up">5⭐ LUXURY CHAUFFEUR SERVICE</div>
+            <h1 class="fade-in-up">Pearl Driver<br>Paris</h1>
+            <p class="hero-subtitle fade-in-up">Exclusive English-speaking chauffeur service. CDG/Orly VIP transfers, private tours & executive transportation.</p>
+            <div class="cta-buttons">
+                <a href="#booking" class="btn btn-primary fade-in-up">
+                    <i class="fas fa-crown"></i> Book Luxury Transfer
+                </a>
+                <a href="https://wa.me/33763403910?text=👑%20Pearl%20Driver%20Paris%20-%20Luxury%20transfer%20request" class="btn btn-secondary fade-in-up" target="_blank">
+                    <i class="fab fa-whatsapp"></i> WhatsApp Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in-up">Luxury Services</h2>
+            <div class="services-grid">
+                <div class="service-card fade-in-up">
+                    <div class="service-icon"><i class="fas fa-plane-arrival"></i></div>
+                    <h3>Airport VIP</h3>
+                    <p>CDG & Orly private transfers with dedicated meet & greet. Flight tracking, name sign, luggage service included.</p>
+                </div>
+                <div class="service-card fade-in-up">
+                    <div class="service-icon"><i class="fas fa-clock"></i></div>
+                    <h3>Executive Hourly</h3>
+                    <p>Premium hourly service for meetings, shopping & sightseeing. Mercedes-class comfort, 2h minimum.</p>
+                </div>
+                <div class="service-card fade-in-up">
+                    <div class="service-icon"><i class="fas fa-car-side"></i></div>
+                    <h3>Full Day Exclusive</h3>
+                    <p>Your private driver for 8h+. Business trips, weddings, city discovery. Total flexibility.</p>
+                </div>
+                <div class="service-card fade-in-up">
+                    <div class="service-icon"><i class="fas fa-route"></i></div>
+                    <h3>Paris Private Tours</h3>
+                    <p>Bespoke tours: Eiffel Tower, Louvre, Montmartre. Insider routes, no crowds, photo stops.</p>
+                </div>
+                <div class="service-card fade-in-up">
+                    <div class="service-icon"><i class="fas fa-mountain-city"></i></div>
+                    <h3>Day Trips Prestige</h3>
+                    <p>Versailles Palace, Champagne region, Loire castles. Full-day luxury excursions.</p>
+                </div>
+                <div class="service-card fade-in-up">
+                    <div class="service-icon"><i class="fas fa-briefcase"></i></div>
+                    <h3>Business Class</h3>
+                    <p>Corporate transfers with WiFi, refreshments, newspapers. Discreet & impeccable service.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking -->
+    <section id="booking" class="section booking-section">
+        <div class="container">
+            <h2 class="section-title fade-in-up">Secure Your Luxury Transfer</h2>
+            <form class="booking-form fade-in-up" onsubmit="submitBooking(event)">
+                <div class="form-group">
+                    <label><i class="fas fa-user"></i> Full Name *</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-phone"></i> Phone/WhatsApp *</label>
+                    <input type="tel" id="phone" required>
+                </div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                    <div class="form-group">
+                        <label><i class="fas fa-calendar"></i> Date *</label>
+                        <input type="date" id="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-clock"></i> Time *</label>
+                        <input type="time" id="time" required>
+                    </div>
+                </div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                    <div class="form-group">
+                        <label><i class="fas fa-map-marker-alt"></i> Pickup *</label>
+                        <input type="text" id="pickup" placeholder="Hotel, airport..." required>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-flag-checkered"></i> Destination *</label>
+                        <input type="text" id="destination" placeholder="Airport, restaurant..." required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-crown"></i> Service Type *</label>
+                    <select id="service" required>
+                        <option value="">Select luxury service</option>
+                        <option value="airport">VIP Airport Transfer</option>
+                        <option value="hourly">Executive Hourly</option>
+                        <option value="day">Full Day Exclusive</option>
+                        <option value="tour">Paris Private Tour</option>
+                        <option value="daytrip">Prestige Day Trip</option>
+                        <option value="business">Business Class</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.3rem; padding: 1.5rem;">
+                    <i class="fas fa-paper-plane"></i> Reserve Luxury Transfer
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in-up">Why Pearl Driver Paris</h2>
+            <div class="about-stats fade-in-up">
+                <div class="stat-item">
+                    <span class="stat-number">24/7</span>
+                    <span>Always Available</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">🇬🇧🇫🇷</span>
+                    <span>Fluent English</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">5⭐</span>
+                    <span>Perfect Reviews</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">CDG/ORY</span>
+                    <span>Airport Specialist</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="section" style="background: var(--dark);">
+        <div class="container">
+            <h2 class="section-title fade-in-up">Luxury Experience</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80')"></div>
+                <div class="gallery-item" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1564507592333-cde0d2d6eaa5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80')"></div>
+                <div class="gallery-item" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80')"></div>
+                <div class="gallery-item" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1571896349840-0d6f5f398e8d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80')"></div>
+                <div class="gallery-item" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1558618047-3c8c76ca3e71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80')"></div>
+                <div class="gallery-item" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80')"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in-up">5⭐ Client Reviews</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 3rem;">
+                <div class="testimonial-card fade-in-up">
+                    <div class="stars">★★★★★</div>
+                    <p>"The most luxurious airport transfer in Paris. Driver was impeccable, car immaculate, service beyond expectations."</p>
+                    <strong>— Sarah Johnson, New York</strong>
+                </div>
+                <div class="testimonial-card fade-in-up">
+                    <div class="stars">★★★★★</div>
+                    <p>"Perfect Versailles day trip. Professional driver with excellent Paris knowledge. VIP experience throughout."</p>
+                    <strong>— Michael Reynolds, London</strong>
+                </div>
+                <div class="testimonial-card fade-in-up">
+                    <div class="stars">★★★★★</div>
+                    <p>"Used for all business week in Paris. Punctual, discreet, luxury vehicle. Already rebooked for next trip."</p>
+                    <strong>— Emma Laurent, Dubai</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 4rem; margin-bottom: 3rem;">
+                <div>
+                    <h3 class="logo" style="margin-bottom: 1rem;">💎 Pearl Driver Paris</h3>
+                    <p style="opacity: 0.8;">Paris' premier luxury chauffeur service. Discreet, professional, impeccable.</p>
+                </div>
+                <div>
+                    <h4>📞 Contact</h4>
+                    <p style="font-size: 1.3rem; margin-bottom: 1rem;">
+                        <i class="fab fa-whatsapp" style="color: #25D366; margin-right: 1rem;"></i>
+                        <a href="https://wa.me/33763403910" style="color: var(--pearl); text-decoration: none; font-weight: 600;">07 63 40 39 10</a>
+                    </p>
+                    <p>
+                        <i class="fas fa-envelope" style="margin-right: 1rem;"></i>
+                        <a href="mailto:pearldriverparis@gmail.com" style="color: var(--pearl);">pearldriverparis@gmail.com</a>
+                    </p>
+                </div>
+            </div>
+            <div style="text-align: center; padding-top: 3rem; border-top: 1px solid rgba(255,255,255,0.1); opacity: 0.7;">
+                <p>&copy; 2024 Pearl Driver Paris. Luxury Redefined.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp -->
+    <a href="https://wa.me/33763403910?text=👑%20Pearl%20Driver%20Paris%20-%20Luxury%20transfer%20request" 
+       class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Intersection Observer pour animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
+
+        // Navbar scroll
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+                navbar.style.background = 'rgba(10,10,10,0.98)';
+                navbar.style.backdropFilter = 'blur(40px)';
+            } else {
+                navbar.style.background = 'rgba(10,10,10,0.95)';
+                navbar.style.backdropFilter = 'blur(30px)';
+            }
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', e => {
+                e.preventDefault();
+                document.querySelector(anchor.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            });
+        });
+
+        // Booking form
+        function submitBooking(e) {
+            e.preventDefault();
+            const data = {
+                name: document.getElementById('name').value,
+                phone: document.getElementById('phone').value,
+                date: document.getElementById('date').value,
+                time: document.getElementById('time').value,
+                pickup: document.getElementById('pickup').value,
+                destination: document.getElementById('destination').value,
+                service: document.getElementById('service').value
+            };
+
+            const message = `👑 *PEARL DRIVER PARIS - LUXURY BOOKING*
+
+👤 *Client:* ${data.name}
+📱 *Contact:* ${data.phone}
+📅 *Date/Time:* ${data.date} ${data.time}
+📍 *Pickup:* ${data.pickup}
+🎯 *Destination:* ${data.destination}
+💎 *Service:* ${data.service}
+
+Please confirm availability for this VIP transfer!`;
+
+            window.open(`https://wa.me/33763403910?text=${encodeURIComponent(message)}`, '_blank');
+            alert('✅ Luxury booking sent! Expect VIP confirmation shortly.');
+            e.target.reset();
+        }
+
+        document.getElementById('date').min = new Date().toISOString().split('T')[0];
+    </script>
+</body>
+</html>
